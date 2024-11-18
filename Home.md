@@ -7,13 +7,15 @@
 
 Uusi task workflow:
 
-```git checkout development
+```
+git checkout development
 git pull origin development
 git checkout -b selkeabranchnimi
 ```
 
 Työskennellessä: 
-```git add .
+```
+git add .
 git commit -m "hyvä kuvaus muutoksista"
 git push origin selkeabranchnimi
 ```
@@ -23,7 +25,8 @@ Ja muista siirtää taskia boardilla eteenpäin.
 
 Ja TÄRKEÄ, mergetessä: 
 
-```git checkout development
+```
+git checkout development
 git pull origin development
 git checkout selkeabranchnimi
 git merge development
