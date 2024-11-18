@@ -18,6 +18,9 @@ git commit -m "hyvä kuvaus muutoksista"
 git push origin selkeabranchnimi
 ```
 
+Kerro myös daily scrum-kanavalla mitä olet tehnyt, niin muut pysyvät kärryillä.
+Ja muista siirtää taskia boardilla eteenpäin.
+
 Ja TÄRKEÄ, mergetessä: 
 
 ```git checkout development
