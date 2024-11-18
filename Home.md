@@ -1,0 +1,29 @@
+# Perus Workflow:
+
+1. Ilmoita daily scrum-kanavalla minkä taskin otat työn alle
+2. Mene projektiin ja merkkaa itsesi tekijäksi
+3. Arvioi jäljellä oleva työaika taskille (päivitä päivän päätteeksi myös!)
+4. Siirrä taskia boardilla oikeaan slottiin homman edetessä
+
+Uusi task workflow:
+
+```git checkout development
+git pull origin development
+git checkout -b selkeabranchnimi
+```
+
+Työskennellessä: 
+```git add .
+git commit -m "hyvä kuvaus muutoksista"
+git push origin selkeabranchnimi
+```
+
+Ja TÄRKEÄ, mergetessä: 
+
+```git checkout development
+git pull origin development
+git checkout selkeabranchnimi
+git merge development
+```
+
+Eli ajatus on että mergeä development branch omaan task/feature branchiin, selvitä konfliktit ja sitten vasta mergeä toisinpäin. Näin development branch pitäisi toimia aina.
