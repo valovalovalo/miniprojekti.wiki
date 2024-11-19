@@ -4,8 +4,9 @@
 
 * Koodi on valmista ja toimii
 * Koodi on selkeää ja yhtenevää (pylint, black)
+* Muuttujat ja funktiot/metodit nimetty järkevästi
 * Testit tehty ja menevät läpi
-* Koodi on dokumentoitua
+* Koodi on dokumentoitua (docstring)
 * Ainakin yksi ryhmän jäsen on arvioinut koodin
 * Muutokset mergetty development branchiin
 
