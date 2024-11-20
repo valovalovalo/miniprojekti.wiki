@@ -17,11 +17,11 @@ Työskennellessä:
 ```
 git add .
 git commit -m "hyvä kuvaus muutoksista"
-git push origin selkeabranchnimi
-```
-**HOX** _**ekalla**_ kerralla 
-`
 git push -u origin selkeabranchnimi
+```
+**HOX** vain _**ekalla**_ kerralla -u, sen jälkeen pitäisi riittää
+`
+git push
 `
 
 Kerro myös daily scrum-kanavalla mitä olet tehnyt, niin muut pysyvät kärryillä.
