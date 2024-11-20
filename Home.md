@@ -19,6 +19,10 @@ git add .
 git commit -m "hyvä kuvaus muutoksista"
 git push origin selkeabranchnimi
 ```
+**HOX** _**ekalla**_ kerralla 
+`
+git push -u origin selkeabranchnimi
+`
 
 Kerro myös daily scrum-kanavalla mitä olet tehnyt, niin muut pysyvät kärryillä.
 Ja muista siirtää taskia boardilla eteenpäin.
