@@ -36,4 +36,4 @@ git checkout selkeabranchnimi
 git merge development
 ```
 
-Eli ajatus on että mergeä development branch omaan task/feature branchiin, selvitä konfliktit ja sitten vasta mergeä toisinpäin. Näin development branch pitäisi toimia aina.
+Eli ajatus on että mergeä development branch omaan task/feature branchiin, selvitä konfliktit, tee regressiotestaus ja sitten vasta mergeä toisinpäin. Näin development branch pitäisi toimia aina.
