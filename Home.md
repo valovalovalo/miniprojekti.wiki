@@ -8,8 +8,8 @@
 Uusi task workflow:
 
 ```
-git checkout development
-git pull origin development
+git checkout main
+git pull origin main
 git checkout -b selkeabranchnimi
 ```
 
@@ -27,13 +27,13 @@ git push
 Kerro myös daily scrum-kanavalla mitä olet tehnyt, niin muut pysyvät kärryillä.
 Ja muista siirtää taskia boardilla eteenpäin.
 
-Ja TÄRKEÄ, mergetessä: 
+Mergetessä: 
 
 ```
-git checkout development
-git pull origin development
+git checkout main
+git pull origin main
 git checkout selkeabranchnimi
-git merge development
+git merge main
 ```
 
-Eli ajatus on että mergeä development branch omaan task/feature branchiin, selvitä konfliktit, tee regressiotestaus ja sitten vasta mergeä toisinpäin. Näin development branch pitäisi toimia aina.
+Eli ajatus on että mergeä development branch omaan task/feature branchiin, selvitä konfliktit, tee regressiotestaus ja sitten githubiin tekemään pull request mainiin.
