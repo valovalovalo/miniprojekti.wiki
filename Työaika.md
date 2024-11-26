@@ -9,7 +9,7 @@ Tutkailin vaihtoehtoja DB-testaukselle, päädyin tekemään ReferenceRepository
 
 Ma 2.5h
 
-Tässä meni vähän häpeällisen kauan, mutta tein luokalle mock-testejä.
+Tässä meni vähän häpeällisen kauan, mutta tein luokalle mock-testejä. Setvittiin porukalla myös yksi isompi merge-konflikti.
 
 Ti 1.5h
 
