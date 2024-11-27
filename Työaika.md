@@ -16,4 +16,5 @@ Ti 1.5h
 Mock testit loppuun. Asensin Pylintin projektille Poetryyn ja CI:hin.
 
 Ke 1h
+
 ReferenceRepositoryyn metodi viitteen poistamiselle kannasta. Route poistamiselle app:pyhyn.
