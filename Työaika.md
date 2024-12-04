@@ -29,3 +29,14 @@ UI näkymässä HTML-taulukon ja viitteen poisto napin suunnittelua ja koodausta
 Ke 3.5h
 
 HTML-taulukon ja viitteen poisto napin koodausta, sekä robot testi viitteen poistolle
+
+
+# Sprint 3
+
+### Emil V
+
+Ti: 2h
+UI näkymässä viitteiden järjestämiselle lisätty ominaisuus. Tämän suunnittelua ja koodausta.
+
+Ke: 4h
+UI näkymässä viitteiden järjestämiselle lisätyn ominaisuuden koodaamista ja sille robot testin tekemistä.
