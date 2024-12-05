@@ -40,3 +40,15 @@ UI näkymässä viitteiden järjestämiselle lisätty ominaisuus. Tämän suunni
 
 Ke: 4h
 UI näkymässä viitteiden järjestämiselle lisätyn ominaisuuden koodaamista ja sille robot testin tekemistä.
+
+
+### Jasse
+Pe 1h suunnittelua
+
+Su 6h
+
+Refaktorointia, testien korjailua, dynaamiset input-formit
+
+Ma 1h
+
+Selviteltiin porukalla bugeja
