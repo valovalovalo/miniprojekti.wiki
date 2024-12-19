@@ -1,11 +1,54 @@
-## Viikkoraportit 
+# Ohjelmistotuotantoprojektin loppuraportti
 
-Kirjoita tänne joka viikko muutama ongelma mitä tuli vastaan. "Mitä opin" -tyyppisesti. Ranskalaiset viivat riittää. On sitten matskua kirjoittaa raportti.
+## Projektinhallinta
 
-### Jasse:
-Sprint 1
-- github project insights ei anna ilmaisversiossa laittaa x-akselille aikaa, joten burndown-kaaviota ei saa sieltä ulos. Ärsyttävää.
+Projekti toteutettiin ketterän kehityksen periaatteilla neljän sprintin aikana.
+Projektinhallintaan käytettiin GitHub Projectsia, joka osoittautui varsin toimivaksi ratkaisuksi. Projektissa oli backlog-, task-list- ja board-näkymät, joiden avulla sprinttien etenemistä oli helppo seurata. Analytiikkasivu näytti jäljellä olevan arvioidun työajan. Tämä visualisointi auttoi pysymään ajan tasalla viikon hommien tilasta.
 
-Sprint 2
-- Oli mukavaa tehdä livenä maanantaina. Tässä jää kuitenkin aika paljon suunnittelua task-kuvausten ulkopuolelle, joten sellaisia asioita on paljon mukavampi (ja nopeampi) pallotella livenä kuin Discordissa.
-- Selvitettiin myös ensimmäinen isompi merge-konflikti. Sekin meni kahdestaan kivemmin kuin yksin.
+## Keskeiset havainnot ja opit
+
+### Aikataulu ja suunnittelu
+
+Tehtävien aikavaatimusten estimointi osoittautui vaikeaksi, ja toteutuksiin kului yleensä ennakoitua enemmän aikaa.
+Huolellisen suunnittelun merkitys korostui projektin edetessä - liian nopeasti toteutetut ja kovakoodatut ratkaisut aiheuttivat myöhemmin ongelmia.
+User Story -tehtävien siirtäminen suosiolla seuraavalle viikolle ajoissa osoittautui hyväksi käytännöksi projektin hallinnassa.
+
+### Tiimityöskentely ja kommunikaatio
+
+Live-työskentelysessiot osoittautuivat erittäin tehokkaiksi sekä suunnittelussa että ongelmanratkaisussa verrattuna etätyöskentelyyn.
+Työaikakirjanpito tuntui turhalta, jätimme se pois viimeisellä viikolla. Luottamus on parempi strategia kuin raportointi.
+
+Projektin alussa ilmeni hieman päällekkäistä työtä, kun kaksi tiimiläistä työsti samaa tehtävää. Sorruimme jonkin verran deadline-vetoisuuteen. Asiakastapaamisen jälkeen hengähdettiin ja asiat etenivät usein vasta muutama päivä ennen deadlinea, mikä saattoi laskea koodin laatua.
+Kommunikaatiokäytäntöjä kehitettiin kuitenkin aktiivisesti projektin aikana. Siiloutumista vastaan kannattaa ja voi taistella.
+
+### Versionhallinta
+
+Teimme joitain versionhallintaan liittyviä havaintoja.
+Main-haaran suojaaminen ja pull requestien käyttö on koodin laadunvalvonnan kannalta hyviä tekniikoita.
+Pitkään elävät feature-branchit aiheuttivat muutaman isomman merge-konfliktin, minkä vuoksi branchien pitäminen lyhytikäisinä todettiin järkeväksi.
+Force push -komennon käyttöä tulee välttää, vaikka tietäisikin mitä on tekemässä. Yksi hieman mysteeriksi jäänyt Githubin force push -ongelma saatiin nimittäin aikaiseksi, demoa edeltävänä iltana tietenkin. Jostain syystä yhteen branchiin ihan hallitusti tehty force push puski samaan aikaan (yhdellä komennolla) toisen branchin ajassa taaksepäin. Tästä onneksi selvittiin pienellä Googlailulla. Tuntui myös, että ryhmä hioitui kasaan pienestä vastoinkäymisestä.
+
+### Muita kohdattuja ongelmia:
+
+Robot-testit alkoivat CI:ssä toimia epäluotettavasti. Ratkaisimme ongelman lisäämällä 0.1 sekunnin viiveen headless-testeille.
+
+Github Projectsista pitää maksaa, että saa analytiikkaa ajan funktiona. Eli sprint burndownin sai näkymään vain sen hetkisen tilanteen, ei historiaa ja ennustusta. Sprint burndown olisi siis pitänyt rakentaa Excelissä, tai vastaavassa, mikä olisi tarkoittanut kaikkien taskien manuaalista kopioimista. Ratkaisimme ongelman päättämällä jättää hienostuneen burndown-kaavion tekemättä ja hyväksyä pistesakon. Toteutimme analytiikan taskeissa jäljellä olevasta ajasta Projectsiin niin hyvin kuin sen pystyi, eli analytics-sivu näytti sen hetkisen jäljellä olevan arvioidun työajan nykyiselle sprintille.
+
+Pylinttiin säädetty fail-raja 9 oli ehkä vähän alhainen, linttaus meinasi välillä kiireessä unohtua.
+
+Tietokannan testaus jäi myös mysteeriksi. Ratkaisimme asian Mock-testaamalla hieman pinnallisesti Backendin ReferenceRepositorya.
+
+## Mikä sujui hyvin?
+
+Meillä oli alusta asti projekti kasassa, olimme valmistautuneet hyvin nollasprintissä: organisaatio ja Github project oli heti ensimmäisen viikon alussa jo käytössä. Osasimme aika hyvin priorisoida tekemistä: heti kun alkoi näyttää siltä, ettei kaikkea saada tehtyä, siirsimme suosiolla jonkin storyn seuraavalle viikolle. Pidimme huolta, että saamme joka sprintiin storyja DoDin mukaisesti tehtyä.
+Kaikki osallistuivat tekemiseen, eikä meillä ollut mitään konflikteja.
+
+## Mitä opimme?
+
+Tärkeimmät opit:
+
+- Projektinhallintaan kannattaakin panostaa
+- Kommunikaatio on avain
+- Ryhmällä tekeminen on hidasta, mutta koodin laadun kannalta on kyllä erittäin edullista, että toinen tuore silmäpari tarkistaa ratkaisuja.
+
+Projekti tarjosi arvokkaita oppeja sekä teknisestä toteutuksesta että tiimityöskentelystä.
