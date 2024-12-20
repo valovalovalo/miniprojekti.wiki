@@ -24,25 +24,25 @@ User Story -tehtävien siirtäminen suosiolla seuraavalle viikolle ajoissa osoit
 ### Tiimityöskentely ja kommunikaatio
 
 Live-työskentelysessiot osoittautuivat erittäin tehokkaiksi sekä suunnittelussa että ongelmanratkaisussa verrattuna etätyöskentelyyn.
-Työaikakirjanpito tuntui turhalta, jätimme se pois viimeisellä viikolla. Luottamus on parempi strategia kuin raportointi.
+Työaikakirjanpito sen sijaan tuntui turhalta, joten jätimme se pois viimeisellä viikolla. Luottamus on parempi strategia kuin raportointi.
 
-Projektin alussa ilmeni hieman päällekkäistä työtä, kun kaksi tiimiläistä työsti samaa tehtävää. Sorruimme jonkin verran deadline-vetoisuuteen. Asiakastapaamisen jälkeen hengähdettiin ja asiat etenivät usein vasta muutama päivä ennen deadlinea, mikä saattoi laskea koodin laatua.
+Projektin alussa ilmeni hieman päällekkäistä työtä, kun kaksi tiimiläistä työsti samaa tehtävää. Sorruimme myös jonkin verran deadline-vetoisuuteen. Asiakastapaamisen jälkeen hengähdettiin ja asiat etenivät usein vasta muutama päivä ennen deadlinea, mikä saattoi laskea koodin laatua.
 Kommunikaatiokäytäntöjä kehitettiin kuitenkin aktiivisesti projektin aikana. Siiloutumista vastaan kannattaa ja voi taistella.
 
 ### Versionhallinta
 
 Teimme joitain versionhallintaan liittyviä havaintoja.
-Main-haaran suojaaminen ja pull requestien käyttö on koodin laadunvalvonnan kannalta hyviä tekniikoita.
+Main-haaran suojaaminen ja pull requestien käyttö ovat koodin laadunvalvonnan kannalta hyviä tekniikoita.
 Pitkään elävät feature-branchit aiheuttivat muutaman isomman merge-konfliktin, minkä vuoksi branchien pitäminen lyhytikäisinä todettiin järkeväksi.
-Force push -komennon käyttöä tulee välttää, vaikka tietäisikin mitä on tekemässä. Yksi hieman mysteeriksi jäänyt Githubin force push -ongelma saatiin nimittäin aikaiseksi, demoa edeltävänä iltana tietenkin. Jostain syystä yhteen branchiin ihan hallitusti tehty force push puski samaan aikaan (yhdellä komennolla) toisen branchin ajassa taaksepäin. Tästä onneksi selvittiin pienellä Googlailulla. Tuntui myös, että ryhmä hioitui kasaan pienestä vastoinkäymisestä.
+Huomasimme myös, että Force push -komennon käyttöä tulee välttää, vaikka tietäisikin mitä on tekemässä. Yksi hieman mysteeriksi jäänyt Githubin force push -ongelma saatiin nimittäin aikaiseksi, demoa edeltävänä iltana tietenkin. Jostain syystä yhteen branchiin hallitusti tehty force push puski samaan aikaan (yhdellä komennolla) toisen branchin ajassa taaksepäin. Tästä onneksi selvittiin pienellä Googlailulla. Tuntui myös, että ryhmä hioitui kasaan pienestä vastoinkäymisestä.
 
 ### Muita kohdattuja ongelmia:
 
-Robot-testit alkoivat CI:ssä toimia epäluotettavasti. Ratkaisimme ongelman lisäämällä 0.1 sekunnin viiveen headless-testeille.
+Robot-testit alkoivat CI:ssä toimia epäluotettavasti. Ratkaisimme ongelman lisäämällä pienen viiveen myös CI:n testeille.
 
-Github Projectsista pitää maksaa, että saa analytiikkaa ajan funktiona. Eli sprint burndownin sai näkymään vain sen hetkisen tilanteen, ei historiaa ja ennustusta. Sprint burndown olisi siis pitänyt rakentaa Excelissä, tai vastaavassa, mikä olisi tarkoittanut kaikkien taskien manuaalista kopioimista. Ratkaisimme ongelman päättämällä jättää hienostuneen burndown-kaavion tekemättä ja hyväksyä pistesakon. Toteutimme analytiikan taskeissa jäljellä olevasta ajasta Projectsiin niin hyvin kuin sen pystyi, eli analytics-sivu näytti sen hetkisen jäljellä olevan arvioidun työajan nykyiselle sprintille.
+Github organisaation ilmaisversiossa ei saa kaavioihin analytiikkaa ajan funktiona. Siksi sprint burndown-diagnostiikan sai näkymään vain sen hetkisen tilanteen mukaan, ei siis historiaa tai ennustusta. Parempaa näkymää varten sprint burndown olisi pitänyt rakentaa Excelissä, tai vastaavassa, mikä olisi tarkoittanut kaikkien taskien jatkuvaa manuaalista kopioimista. Ratkaisimme ongelman päättämällä jättää hienostuneen burndown-kaavion tekemättä ja hyväksyä pistesakon. Toteutimme diagnostikkan taskeissa jäljellä olevasta ajasta Projectsin Diagnostics näkymässä niin hyvin kuin sen pystyi, eli diagnostics-sivu näytti sen hetkisen jäljellä olevan arvioidun työajan nykyiselle sprintille.
 
-Pylinttiin säädetty fail-raja 9 oli ehkä vähän alhainen, linttaus meinasi välillä kiireessä unohtua.
+Pylinttiin säätämämme fail-raja 9.0 oli ehkä vähän alhainen, linttaus meinasi välillä kiireessä unohtua.
 
 Tietokannan testaus jäi myös mysteeriksi. Ratkaisimme asian Mock-testaamalla hieman pinnallisesti Backendin ReferenceRepositorya.
 
