@@ -1,5 +1,13 @@
 # Ohjelmistotuotantoprojektin loppuraportti
 
+## Ryhmän jäsenet
+
+- Emil Karlsson
+- Jonni Tukkimies
+- Matti Averio
+- Jasse Merivirta
+- Emil Visuri
+
 ## Projektinhallinta
 
 Projekti toteutettiin ketterän kehityksen periaatteilla neljän sprintin aikana.
